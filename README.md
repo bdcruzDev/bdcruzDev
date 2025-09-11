@@ -73,9 +73,9 @@ Universidad Nacional de Ingeniería (UNI) – Nicaragua
 
 ## 📊 Estadísticas de GitHub  
 
-![Brandon GitHub Stats](https://github-readme-stats.vercel.app/api?username=brandoncruz&show_icons=true&theme=radical)  
+![Brandon GitHub Stats](https://github-readme-stats.vercel.app/api?username=bdcruzDev&show_icons=true&theme=radical)  
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=brandoncruz&layout=compact&theme=radical)  
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bdcruzDev&layout=compact&theme=radical)  
 
 ---
 
