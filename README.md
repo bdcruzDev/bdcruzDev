@@ -32,6 +32,7 @@ Me apasiona el desarrollo **full stack** y la integración de tecnologías **clo
 ![Razor](https://img.shields.io/badge/Razor-68217A?logo=dotnet&logoColor=white)  
 ![SignalR](https://img.shields.io/badge/SignalR-512BD4?logo=dotnet&logoColor=white)  
 ![AutoMapper](https://img.shields.io/badge/AutoMapper-FF5733?logo=dotnet&logoColor=white)  
+![Ardalis.Result](https://img.shields.io/badge/Ardalis.Result-2C3E50?logo=dotnet&logoColor=white)  
 
 **Bases de Datos:**  
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoft-sql-server&logoColor=white)  
@@ -43,6 +44,7 @@ Me apasiona el desarrollo **full stack** y la integración de tecnologías **clo
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)  
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=github-actions&logoColor=white)  
 ![GCP](https://img.shields.io/badge/Google%20Cloud-4285F4?logo=google-cloud&logoColor=white)  
+![IIS](https://img.shields.io/badge/IIS-0078D7?logo=microsoft&logoColor=white)  
 
 ---
 
